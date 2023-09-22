@@ -9,4 +9,7 @@ En la presente página se detallan las actividades realizadas por fecha.
 * 18/09: se investiga el uso de Router y Link para evitar la recarga de página al clickear botones. Se actualizan los mismos.
 * 22/09: se agregan colores asociados a cada listado/botón
 
+![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/4875c5b8-f81c-4589-817e-b86a1a2445d1)
+
+
 ## ATM Raspberry
