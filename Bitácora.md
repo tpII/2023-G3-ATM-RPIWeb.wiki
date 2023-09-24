@@ -17,7 +17,7 @@ En la presente página se detallan las actividades realizadas por fecha.
 
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/c66fa425-db65-4cf7-8755-11fcc04b48b0)
 
-* 24/09: se agrega vista de "Agregar tarjeta" y se le da funcionalidad completa. Se importa la librería Axios para facilitar los requests (POST y PATCH). Se analiza las diferencias entre window.location.replace() y navigate(). Se crea el listado de tarjetas, con opciones de baneo y desbaneo también funcionales.
+* 24/09: se agrega vista de "Agregar tarjeta" y se le da funcionalidad completa. Se importa la librería Axios para facilitar los requests (POST y PATCH). Se analiza las diferencias entre window.location.replace() y navigate(). Se crea el listado de tarjetas, con opciones de baneo y desbaneo también funcionales. Se agrega pantalla simple para insertar usuario y se agrega linkeo de las tarjetas a los clientes.
 
 ## ATM Raspberry
 * 18/09: recepcion de materiales por parte de la catedra (Raspberry, Lector Rfid, USB)
