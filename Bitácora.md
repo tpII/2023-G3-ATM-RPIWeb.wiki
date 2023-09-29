@@ -18,6 +18,7 @@ En la presente página se detallan las actividades realizadas por fecha.
 * 24/09: se agrega el apartado "Efectivo en cajero" en HomePage, con 2 botones: edit y settings. Este último permite acceder a la pantalla para establecer los límites del cajero (a desarrollar).
 * 24/09: se agrega vista de "Agregar tarjeta" y se le da funcionalidad completa. Se importa la librería Axios para facilitar los requests (POST y PATCH). Se analiza las diferencias entre window.location.replace() y navigate(). Se crea el listado de tarjetas, con opciones de baneo y desbaneo también funcionales. Se agrega pantalla simple para insertar usuario y se agrega linkeo de las tarjetas a los clientes.
 * 28/09: configuración del broker MQTT en Windows 10, suscripción en backend y pruebas del tema "cajero/efectivo" con React.
+* 28/09: clase en facultad, se consulta por actualización del valor "cajero/efectivo" en frontend (ya que en backend con MQTT es "tiempo real"), y se resuelve que una posibilidad es emplear un WebSocket para evitar consultar con GET requests cada cierto período.
 * 29/09: reemplazo de todas las solicitudes GET (fetch) por Axios.get(url) para simplificación de código.
 
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/30108808-9edd-4317-8ffb-efe8b23278a6)
@@ -25,6 +26,7 @@ En la presente página se detallan las actividades realizadas por fecha.
 # ATM Raspberry
 * 18/09: recepción de materiales por parte de la catedra (Raspberry, Lector Rfid, USB)
 * 18/09: instalación de raspbian en USB
+* 24/09: se averiguan las posibilidades de salida HDMI debido a que no será posible usar un monitor de la facultad para visualizar la interfaz simple del cajero. Además de la opción del proyector, también se puede usar un conversor HDMI-USB (obligatorio), y usar una notebook como pantalla.
 * 28/09: se bootea desde USB otorgado por cátedra, se conecta a HDMI para visualizar la consola. También se logra realizar una lectura exitosa con el RFID Rc522 sobre una tarjeta de prueba.
 
-<hay video...>
+// hay video...
