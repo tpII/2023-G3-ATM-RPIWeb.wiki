@@ -19,6 +19,8 @@ Del 15 al 21 de septiembre
 * 18/09: recepción de materiales por parte de la catedra (Raspberry, Lector Rfid, USB)
 * 18/09: instalación de raspbian en USB
 
+![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/0b078222-ac30-4595-92b9-74be6fc52c54)
+
 # Semana 3
 Del 22 al 28 de septiembre, hasta la consulta previa a la entrega del primer avance.
 
@@ -54,3 +56,5 @@ Del 29 de septiembre al 5 de octubre.
 * 03/10: creación de tabla para listado de usuarios con botón de borrado. Se investiga e implementa el uso de la función aggregate().lookup() de Mongoose como equivalente del JOIN de SQL. También se realiza chequeo de existencia de tarjetas a nombre del cliente al momento de borrar.
 * 03/10: se agrega animación de "loading" que dura al menos 200 ms durante la carga de los listados de usuarios y tarjetas.
 * 03/10: corrección de bugs varios por estilos css
+
+![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/63e1c8ac-0719-41bd-86e4-13d271351c17)
