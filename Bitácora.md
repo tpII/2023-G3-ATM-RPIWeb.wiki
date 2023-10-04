@@ -1,17 +1,31 @@
 En la presente página se detallan las actividades realizadas por fecha.
 
-# General
+# Actividades previas
+* 06/09: creación del proyecto de Node-React e incorporación del banner, con tema light y dark. Primer uso de componentes, props y useState.
+
+# Semana 1
+Del 8 al 14 de septiembre, a partir de la entrega del plan de proyecto.
+
 * 11/09: asignación de las primeras historias de usuario mediante Pivotal Tracker
+* 11/09: se investiga sobre la ubicación de los archivos locales de MongoDB. Se encuentra un primer inconveniente: al parecer una misma colección puede estar repartida entre varios archivos con nombres ofuscados. Se crean documentos de prueba. Se exportan colecciones vía JSON.
 
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/89541685/c764d3a4-3820-4fd9-a383-363b59ef9f8f)
 
-* 27/09: correcciones varias del plan de proyecto y redacción de las nuevas secciones del informe de avance
+# Semana 2
+Del 15 al 21 de septiembre
 
-# Tablero Web
-* 06/09: creación del proyecto de Node-React e incorporación del banner, con tema light y dark. Primer uso de componentes, props y useState.
-* 11/09: se investiga sobre la ubicación de los archivos locales de MongoDB. Se crean documentos de prueba. Se exportan colecciones vía JSON.
 * 17/09: se crea un menú básico con 3 botones para acceder a los 3 listados: usuarios, tarjetas y transacciones.
 * 18/09: se investiga el uso de Router y Link para evitar la recarga de página al clickear botones. Se actualizan los mismos.
+* 18/09: recepción de materiales por parte de la catedra (Raspberry, Lector Rfid, USB)
+* 18/09: instalación de raspbian en USB
+
+# Semana 3
+Del 22 al 28 de septiembre, hasta la consulta previa a la entrega del primer avance.
+
+## General
+* 27/09: correcciones varias del plan de proyecto y redacción de las nuevas secciones del informe de avance
+
+## Tablero Web
 * 22/09: se agregan colores asociados a cada listado/botón
 * 22/09: se investiga el uso de mongoose y express para el backend. Se realiza la separación de la parte web en backend y frontend (dos proyectos de Node). Se crean los primeros modelos, controladores y rutas (APIs) para la obtención de contadores del dashboard. Se realizan las peticiones GET desde React. Primer uso de useEffect.
 * 23/09: se estructuran las colecciones (definicion de campos y tipo) de la base de datos. Se agrega también el modelo, controlador y API para cuentas.
@@ -19,14 +33,24 @@ En la presente página se detallan las actividades realizadas por fecha.
 * 24/09: se agrega vista de "Agregar tarjeta" y se le da funcionalidad completa. Se importa la librería Axios para facilitar los requests (POST y PATCH). Se analiza las diferencias entre window.location.replace() y navigate(). Se crea el listado de tarjetas, con opciones de baneo y desbaneo también funcionales. Se agrega pantalla simple para insertar usuario y se agrega linkeo de las tarjetas a los clientes.
 * 28/09: configuración del broker MQTT en Windows 10, suscripción en backend y pruebas del tema "cajero/efectivo" con React.
 * 28/09: clase en facultad, se consulta por actualización del valor "cajero/efectivo" en frontend (ya que en backend con MQTT es "tiempo real"), y se resuelve que una posibilidad es emplear un WebSocket para evitar consultar con GET requests cada cierto período.
-* 29/09: reemplazo de todas las solicitudes GET (fetch) por Axios.get(url) para simplificación de código.
+
+## ATM Raspberry
+* 24/09: se averiguan las posibilidades de salida HDMI debido a que no será posible usar un monitor de la facultad para visualizar la interfaz simple del cajero. Además de la opción del proyector, también se puede usar un conversor HDMI-USB (obligatorio), y usar una notebook como pantalla.
+* 28/09: se bootea desde USB otorgado por cátedra, se conecta a HDMI para visualizar la consola.
+* 28/09: se logra realizar una lectura exitosa con el RFID Rc522 sobre una tarjeta de prueba (adjuntar video...)
 
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/30108808-9edd-4317-8ffb-efe8b23278a6)
 
-# ATM Raspberry
-* 18/09: recepción de materiales por parte de la catedra (Raspberry, Lector Rfid, USB)
-* 18/09: instalación de raspbian en USB
-* 24/09: se averiguan las posibilidades de salida HDMI debido a que no será posible usar un monitor de la facultad para visualizar la interfaz simple del cajero. Además de la opción del proyector, también se puede usar un conversor HDMI-USB (obligatorio), y usar una notebook como pantalla.
-* 28/09: se bootea desde USB otorgado por cátedra, se conecta a HDMI para visualizar la consola. También se logra realizar una lectura exitosa con el RFID Rc522 sobre una tarjeta de prueba.
+# Semana 4
+Del 29 de septiembre al 5 de octubre.
 
-// hay video...
+## Tablero Web
+* 29/09: reemplazo de todas las solicitudes GET (fetch) por Axios.get(url) para simplificación de código.
+* 01/10: implementación y prueba del WebSocket para comunicación del tema "cajero/efectivo" en tiempo real entre backend-frontend.
+* 03/10: se agregan "PageHeaders" que indican sección actual y permiten volver atrás en los formularios.
+* 03/10: control de cantidad y tipo de caracteres en formularios
+* 03/10: se diseña y agrega componente de tarjeta de crédito realista para dicho formulario.
+* 03/10: creación de tabla para listado de tarjetas con botones para borrado, baneo y desbloqueo.
+* 03/10: creación de tabla para listado de usuarios con botón de borrado. Se investiga e implementa el uso de la función aggregate().lookup() de Mongoose como equivalente del JOIN de SQL. También se realiza chequeo de existencia de tarjetas a nombre del cliente al momento de borrar.
+* 03/10: se agrega animación de "loading" que dura al menos 200 ms durante la carga de los listados de usuarios y tarjetas.
+* 03/10: corrección de bugs varios por estilos css
