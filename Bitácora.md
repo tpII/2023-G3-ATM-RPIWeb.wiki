@@ -58,3 +58,14 @@ Del 29 de septiembre al 5 de octubre.
 * 03/10: corrección de bugs varios por estilos css
 
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/63e1c8ac-0719-41bd-86e4-13d271351c17)
+
+# Semana 5
+Del 13/10 al 19/10 
+
+## Tablero Web
+18/10 se diseñó e implementó la interfaz que permite establecer los limites de retiro de dinero.
+18/10 se agrega un mensaje que, en caso de no haber datos en la tabla accedida, indica que no hay datos parta mostrar en ella. 
+
+## ATM Raspberry 
+19/10 se logró realizar una publicación MQTT desde la Raspberry que fue recibida en Windows.  
+
