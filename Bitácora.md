@@ -80,3 +80,5 @@ Del 13 al 19 de octubre.
 * 19/10: se logró realizar una publicación MQTT desde la Raspberry (vía comando mosquitto_pub) que fue recibida en Windows.  
 * 20/10: se crea el programa de Python "CajeroMain" para realizar la lectura de tarjeta y mostrar las opciones disponibles. Se permite la inserción y retiro de efectivo. Se agregan los controles según el efectivo presente en el cajero y se realizan publicaciones MQTT vía librería Paho-MQTT.
 * 20/10: se suscribe a los tópicos "cajero/limite_min" y "cajero/limite_max", con los callbacks de actualización de variables. Se agregan los controles correspondientes al momento de retirar efectivo.
+
+![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/6712b066-8ce4-4966-93c7-c916f8e5b21c)
