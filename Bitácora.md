@@ -60,7 +60,7 @@ Del 29 de septiembre al 5 de octubre.
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/63e1c8ac-0719-41bd-86e4-13d271351c17)
 
 # Semana 5
-Del 13/10 al 19/10 
+Del 13 al 19 de octubre.
 
 ## Tablero Web
 * 18/10 se diseñó e implementó la interfaz que permite establecer los limites de retiro de dinero.
