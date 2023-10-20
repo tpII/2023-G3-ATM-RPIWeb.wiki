@@ -52,12 +52,16 @@ Del 29 de septiembre al 5 de octubre.
 * 03/10: se agregan "PageHeaders" que indican sección actual y permiten volver atrás en los formularios.
 * 03/10: control de cantidad y tipo de caracteres en formularios
 * 03/10: se diseña y agrega componente de tarjeta de crédito realista para dicho formulario.
-* 03/10: creación de tabla para listado de tarjetas con botones para borrado, baneo y desbloqueo.
-* 03/10: creación de tabla para listado de usuarios con botón de borrado. Se investiga e implementa el uso de la función aggregate().lookup() de Mongoose como equivalente del JOIN de SQL. También se realiza chequeo de existencia de tarjetas a nombre del cliente al momento de borrar.
-* 03/10: se agrega animación de "loading" que dura al menos 200 ms durante la carga de los listados de usuarios y tarjetas.
 * 03/10: corrección de bugs varios por estilos css
+* 04/10: creación de tabla para listado de tarjetas con botones para borrado, baneo y desbloqueo.
+* 04/10: creación de tabla para listado de usuarios con botón de borrado. Se investiga e implementa el uso de la función aggregate().lookup() de Mongoose como equivalente del JOIN de SQL. También se realiza chequeo de existencia de tarjetas a nombre del cliente al momento de borrar.
+* 04/10: se agrega animación de "loading" que dura al menos 200 ms durante la carga de los listados de usuarios y tarjetas.
+
+## ATM Raspberry
+* 05/10: se crean los programas Python para lectura y escritura de datos en tarjeta mediante RFID.
 
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/63e1c8ac-0719-41bd-86e4-13d271351c17)
+
 
 # Semana 5
 Del 13 al 19 de octubre.
