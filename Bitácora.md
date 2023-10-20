@@ -63,9 +63,9 @@ Del 29 de septiembre al 5 de octubre.
 Del 13/10 al 19/10 
 
 ## Tablero Web
-18/10 se diseñó e implementó la interfaz que permite establecer los limites de retiro de dinero.
-18/10 se agrega un mensaje que, en caso de no haber datos en la tabla accedida, indica que no hay datos parta mostrar en ella. 
+* 18/10 se diseñó e implementó la interfaz que permite establecer los limites de retiro de dinero.
+* 18/10 se agrega un mensaje que, en caso de no haber datos en la tabla accedida, indica que no hay datos parta mostrar en ella. 
 
 ## ATM Raspberry 
-19/10 se logró realizar una publicación MQTT desde la Raspberry que fue recibida en Windows.  
+* 19/10 se logró realizar una publicación MQTT desde la Raspberry que fue recibida en Windows.  
 
