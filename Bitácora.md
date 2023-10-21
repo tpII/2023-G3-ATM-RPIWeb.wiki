@@ -71,16 +71,6 @@ Del 6 al 12 de octubre, posterior a la entrega del primer avance. Se presentan d
 # Semana 6
 Del 13 al 19 de octubre.
 
-# Semana 7
-Del 20 al 26 de octubre.
-## ATM Raspberry 
-* 21/10: se agrego autenticación para que a la hora de acercar la tarjeta al lector verifique si la misma se encuentra registrada en el sistema.
-* 21/10: se agrego autenticación de PIN para poder acceder al menú del cajero. 
-
-## Tablero Web
-* 21/10: se agregaron funciones para obtener o reemplazar el monto de una cuenta. 
-
-
 ## Tablero Web
 * 18/10: se diseñó e implementó la interfaz que permite establecer los limites de retiro de dinero.
 * 20/10: se agrega el POST para límites de cajeros, y las dos publicaciones correspondientes de MQTT: "cajero/limite_min" y "cajero/limite_max".
@@ -92,3 +82,12 @@ Del 20 al 26 de octubre.
 * 20/10: se suscribe a los tópicos "cajero/limite_min" y "cajero/limite_max", con los callbacks de actualización de variables. Se agregan los controles correspondientes al momento de retirar efectivo.
 
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/6712b066-8ce4-4966-93c7-c916f8e5b21c)
+
+# Semana 7
+Del 20 al 26 de octubre.
+## ATM Raspberry 
+* 21/10: se agrego autenticación para que a la hora de acercar la tarjeta al lector verifique si la misma se encuentra registrada en el sistema.
+* 21/10: se agrego autenticación de PIN para poder acceder al menú del cajero. 
+
+## Tablero Web
+* 21/10: se agregaron funciones para obtener o reemplazar el monto de una cuenta. 
