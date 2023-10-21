@@ -62,32 +62,26 @@ Del 29 de septiembre al 5 de octubre.
 
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/63e1c8ac-0719-41bd-86e4-13d271351c17)
 
-# Semana 5
-Del 6 al 12 de octubre, posterior a la entrega del primer avance. Se presentan dificultades para comunicar la Raspberry y la PC vía MQTT.
+# Semana 5 y 6
+Del 6 al 19 de octubre, posterior a la entrega del primer avance. Se presentan dificultades para comunicar la Raspberry y la PC vía MQTT.
 
 * 08/10: se agrega panel de transacciones, con fecha, origen y destinatario. Cuenta con opción de borrado.
 * 08/10: se agrega el mensaje "Sin datos" para los 3 paneles en caso de no haber datos en la tabla a mostrar. 
-
-# Semana 6
-Del 13 al 19 de octubre.
-
-## Tablero Web
 * 18/10: se diseñó e implementó la interfaz que permite establecer los limites de retiro de dinero.
-* 20/10: se agrega el POST para límites de cajeros, y las dos publicaciones correspondientes de MQTT: "cajero/limite_min" y "cajero/limite_max".
-
-## ATM Raspberry 
 * 19/10: consulta en facultad por problemas MQTT. Se investigaron las posibles causas. Se encontró que se debía a las reglas del Firewall de Windows, y que además se debía editar el archivo de configuración "mosquitto.conf" del broker, instalado en la PC.
 * 19/10: se logró realizar una publicación MQTT desde la Raspberry (vía mosquitto_pub) que fue recibida en Windows.  
-* 20/10: se crea el programa de Python "CajeroMain" para realizar la lectura de tarjeta y mostrar las opciones disponibles. Se permite la inserción y retiro de efectivo. Se agregan los controles según el efectivo presente en el cajero y se realizan publicaciones MQTT vía librería Paho-MQTT.
-* 20/10: se suscribe a los tópicos "cajero/limite_min" y "cajero/limite_max", con los callbacks de actualización de variables. Se agregan los controles correspondientes al momento de retirar efectivo.
-
-![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/6712b066-8ce4-4966-93c7-c916f8e5b21c)
 
 # Semana 7
 Del 20 al 26 de octubre.
+
 ## ATM Raspberry 
+* 20/10: se crea el programa de Python "CajeroMain" para realizar la lectura de tarjeta y mostrar las opciones disponibles. Se permite la inserción y retiro de efectivo. Se agregan los controles según el efectivo presente en el cajero y se realizan publicaciones MQTT vía librería Paho-MQTT.
+* 20/10: se suscribe a los tópicos "cajero/limite_min" y "cajero/limite_max", con los callbacks de actualización de variables. Se agregan los controles correspondientes al momento de retirar efectivo.
 * 21/10: se agrego autenticación para que a la hora de acercar la tarjeta al lector verifique si la misma se encuentra registrada en el sistema.
 * 21/10: se agrego autenticación de PIN para poder acceder al menú del cajero. 
 
 ## Tablero Web
+* 20/10: se agrega el POST para límites de cajeros, y las dos publicaciones correspondientes de MQTT: "cajero/limite_min" y "cajero/limite_max".
 * 21/10: se agregaron funciones para obtener o reemplazar el monto de una cuenta. 
+
+![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/6712b066-8ce4-4966-93c7-c916f8e5b21c)
