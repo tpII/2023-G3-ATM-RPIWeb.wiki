@@ -71,6 +71,16 @@ Del 6 al 12 de octubre, posterior a la entrega del primer avance. Se presentan d
 # Semana 6
 Del 13 al 19 de octubre.
 
+# Semana 7
+Del 20 al 26 de octubre.
+## ATM Raspberry 
+* 21/10: se agrego autenticación para que a la hora de acercar la tarjeta al lector verifique si la misma se encuentra registrada en el sistema.
+* 21/10: se agrego autenticación de PIN para poder acceder al menú del cajero. 
+
+## Tablero Web
+* 21/10: se agregaron funciones para obtener o reemplazar el monto de una cuenta. 
+
+
 ## Tablero Web
 * 18/10: se diseñó e implementó la interfaz que permite establecer los limites de retiro de dinero.
 * 20/10: se agrega el POST para límites de cajeros, y las dos publicaciones correspondientes de MQTT: "cajero/limite_min" y "cajero/limite_max".
