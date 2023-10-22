@@ -76,14 +76,24 @@ Del 20 al 26 de octubre.
 
 ## ATM Raspberry 
 * 20/10: se crea el programa de Python "CajeroMain" para realizar la lectura de tarjeta y mostrar las opciones disponibles. Se permite la inserción y retiro de efectivo. Se agregan los controles según el efectivo presente en el cajero y se realizan publicaciones MQTT vía librería Paho-MQTT.
-* 20/10: se suscribe a los tópicos "cajero/limite_min" y "cajero/limite_max", con los callbacks de actualización de variables. Se agregan los controles correspondientes al momento de retirar efectivo.
+* 20/10: se suscribe y actualizan los límites de extracción. Se agregan los controles correspondientes al momento de retirar efectivo.
 * 21/10: se agrego autenticación para que a la hora de acercar la tarjeta al lector verifique si la misma se encuentra registrada en el sistema.
 * 21/10: se agrego autenticación de PIN para poder acceder al menú del cajero. 
 * 21/10: se utiliza un total de 4 estados MEF para reducir la cantidad de variables globales
+* 21/10: se publica el estado del cajero al iniciar "CajeroMain.py" y al terminar de manera voluntaria vía Ctrl+C.
 
 ## Tablero Web
 * 20/10: se agrega el POST para límites de cajeros, y las dos publicaciones correspondientes de MQTT: "cajero/limite_min" y "cajero/limite_max".
 * 21/10: se agregaron funciones al controlador (backend) para obtener o reemplazar el monto de una cuenta. 
+* 21/10: se muestra el texto "Desconectado" o el efectivo en HomePage, según estado del cajero. Implementado vía MQTT y socket.
+
+## Tópicos MQTT
+Se decidió usar el prefijo "cajero/" en todos los casos.
+
+* 20/10: "limite_min" y "limite_max", publicados por el backend al completar el formulario de Settings.
+* 21/10: "pin_request", publicado por la Raspberry, pasando como mensaje el ID de la tarjeta leída por RFID (interpretado como nro)
+* 21/10: "pin_response", publicado por backend, pasando como mensaje "-1" o el PIN correspondiente a la tarjeta solicitada.
+* 21/10: "status", publicado por Raspberry, pasando como mensaje "1" al arrancar CajeroMain.py y "0" al desconectarse.
 
 En la siguiente figura se muestra la versión inicial de CajeroMain.py, previa al agregado de autenticación vía PIN
 
