@@ -79,9 +79,17 @@ Del 20 al 26 de octubre.
 * 20/10: se suscribe a los tópicos "cajero/limite_min" y "cajero/limite_max", con los callbacks de actualización de variables. Se agregan los controles correspondientes al momento de retirar efectivo.
 * 21/10: se agrego autenticación para que a la hora de acercar la tarjeta al lector verifique si la misma se encuentra registrada en el sistema.
 * 21/10: se agrego autenticación de PIN para poder acceder al menú del cajero. 
+* 21/10: se utiliza un total de 4 estados MEF para reducir la cantidad de variables globales
 
 ## Tablero Web
 * 20/10: se agrega el POST para límites de cajeros, y las dos publicaciones correspondientes de MQTT: "cajero/limite_min" y "cajero/limite_max".
-* 21/10: se agregaron funciones para obtener o reemplazar el monto de una cuenta. 
+* 21/10: se agregaron funciones al controlador (backend) para obtener o reemplazar el monto de una cuenta. 
+
+En la siguiente figura se muestra la versión inicial de CajeroMain.py, previa al agregado de autenticación vía PIN
 
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/6712b066-8ce4-4966-93c7-c916f8e5b21c)
+
+MEF de CajeroMain.py al 21/10:
+
+![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/eb5c0c38-5600-4ccf-a5fb-139a5ed17006)
+
