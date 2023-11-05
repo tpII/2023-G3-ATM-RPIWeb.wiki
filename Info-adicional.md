@@ -31,3 +31,5 @@
 12. Trovó, Matteo (2023). How to Use Wireshark for MQTT Analysis: An In-depth Guide. Disponible en: https://cedalo.com/blog/wireshark-mqtt-guide/
 
 13. Light, Roger (2021). Paho-MQTT Project Description. Consultado el 20 de octubre de 2023. Disponible en: https://pypi.org/project/paho-mqtt/
+
+14. Python Software Foundation (2023). Graphical User Interfaces with Tk. Disponible en: https://docs.python.org/3/library/tk.html
