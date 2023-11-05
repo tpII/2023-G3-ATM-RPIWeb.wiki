@@ -104,7 +104,7 @@ Se decidió usar el prefijo "cajero/" en todos los casos.
 * 23/10: "ingreso_request", publicado por Raspberry, pasa un string combinado del ID de tarjeta y el monto depositado.
 * 23/10: "ingreso_response", publicado por backend, pasa el nuevo saldo en la cuenta asociada, o "-1" si hay error.
 * 23/10: "retiro_request", publicado por Raspberry, pasa un string combinado del ID de tarjeta y el monto solicitado.
-* 23/10: "retiro_response", publicado por backend, pasa el nuevo saldo en la cuenta asociada o dos diferentes códigos de error: "-2" si el monto solicitado excede al disponible en cuenta, o "-1" si no se encontró la tarjeta o cuenta en la base de datos.
+* 23/10: "retiro_response", publicado por backend, pasa el nuevo saldo en la cuenta asociada o un código de error: "-2" si el monto solicitado excede al disponible en cuenta, o "-1" si no se encontró la tarjeta o cuenta en la base de datos.
 
 En la siguiente figura se muestra la versión inicial de CajeroMain.py, previa al agregado de autenticación vía PIN
 
@@ -114,3 +114,10 @@ MEF de CajeroMain.py al 21/10:
 
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/eb5c0c38-5600-4ccf-a5fb-139a5ed17006)
 
+# Semanas 8 y 9
+Del 27 de octubre al 9 de noviembre, fecha de entrega del segundo avance.
+
+## ATM Raspberry
+* 05/11: se investiga y crea una primera interfaz gráfica (GUI en reemplazo de CLI) mediante Tkinter. De momento solo se muestra un texto en el centro de la pantalla y la fecha y hora en la parte inferior, actualizada cada segundo. Branch: GUI
+
+![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/fe1b9553-6d93-4b6b-98fa-7e883fba23a1)
