@@ -121,4 +121,6 @@ Del 27 de octubre al 9 de noviembre, fecha de entrega del segundo avance.
 * 05/11: se investiga y crea una primera interfaz gráfica (GUI en reemplazo de CLI) mediante Tkinter. De momento solo se muestra un texto en el centro de la pantalla y la fecha y hora en la parte inferior, actualizada cada segundo. Branch: GUI
 * 05/11: se agregan controles de error en las operaciones de consulta, depósito y retiro de dinero.
 
-![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/fe1b9553-6d93-4b6b-98fa-7e883fba23a1)
+Tkinter en Windows vs Linux:
+
+![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/5f54763c-eb2d-45ae-a3cb-83c3ecf23682)
