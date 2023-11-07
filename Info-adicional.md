@@ -28,8 +28,10 @@
 
 ## Avance 2
 
-12. Trovó, Matteo (2023). How to Use Wireshark for MQTT Analysis: An In-depth Guide. Disponible en: https://cedalo.com/blog/wireshark-mqtt-guide/
+12. Ine4c Electronics (2021). Instalación Broker Mosquitto en Windows, p. 4-11. Consultado el 19 de octubre de 2023. Disponible en: https://ine4celectronics.com/wp-content/uploads/2021/01/INSTALACION-BROKER-MOSQUITTO-WINDOWS-RASPBERY.pdf 
 
-13. Light, Roger (2021). Paho-MQTT Project Description. Consultado el 20 de octubre de 2023. Disponible en: https://pypi.org/project/paho-mqtt/
+13. Trovó, Matteo (2023). How to Use Wireshark for MQTT Analysis: An In-depth Guide. Disponible en: https://cedalo.com/blog/wireshark-mqtt-guide/
 
-14. Python Software Foundation (2023). Graphical User Interfaces with Tk. Disponible en: https://docs.python.org/3/library/tk.html
+14. Light, Roger (2021). Paho-MQTT Project Description. Consultado el 20 de octubre de 2023. Disponible en: https://pypi.org/project/paho-mqtt/
+
+15. Python Software Foundation (2023). Graphical User Interfaces with Tk. Disponible en: https://docs.python.org/3/library/tk.html
