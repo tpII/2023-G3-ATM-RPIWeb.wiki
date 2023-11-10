@@ -110,10 +110,6 @@ En la siguiente figura se muestra la versión inicial de CajeroMain.py, previa a
 
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/6712b066-8ce4-4966-93c7-c916f8e5b21c)
 
-MEF de CajeroMain.py al 21/10:
-
-![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/eb5c0c38-5600-4ccf-a5fb-139a5ed17006)
-
 # Semanas 8 y 9
 Del 27 de octubre al 9 de noviembre, fecha de entrega del segundo avance.
 
@@ -121,6 +117,7 @@ Del 27 de octubre al 9 de noviembre, fecha de entrega del segundo avance.
 * 05/11: se investiga y crea una primera interfaz gráfica (GUI en reemplazo de CLI) mediante Tkinter. De momento solo se muestra un texto en el centro de la pantalla y la fecha y hora en la parte inferior, actualizada cada segundo. Branch: GUI
 * 05/11: se agregan controles de error en las operaciones de consulta, depósito y retiro de dinero.
 * 06/11: correcciones del código de MEF, grabaciones para el informe de avance y comienzo de redacción
+* 09/11: entrega por ideas y consulta presencial. Se plantea la existencia de interfaz gráfica (GUI) para el cajero, pero no mediante Tkinter, sino un mini-servidor web realizado en Django. La posibilidad de realizar transacciones pasa a objetivo secundario, y la encriptación de datos como posibles mejoras para una futura continuación.
 
 Tkinter en Windows vs Linux (no funcional en Raspbian Lite):
 
