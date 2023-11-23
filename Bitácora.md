@@ -126,7 +126,7 @@ Tkinter en Windows vs Linux (no funcional en Raspbian Lite):
 # Semanas 10 y 11
 Del 10 al 23 de noviembre
 
-# RPI Flask
+## RPI Flask
 * 14/11: se crea una aplicación sencilla de Flask con las pantallas de "Esperando tarjeta" e "Ingreso PIN". Se agrega sonido al presionar las teclas del cajero (NumPad, Enter y Backspace)
 * 16/11: se agrega chequeo de PIN y pantalla de Menú con opción funcional de "Terminar".
 * 18/11: se agrega la MEF y sus estados, en base a lo desarrollado previamente para la versión por consola (CLI). Se añade la fecha y hora al Menú y la pantalla de consulta de saldo. También se agrega una pantalla intermedia "PIN Ack", mientras se recibe el PIN del backend, y una pantalla de error.
@@ -136,6 +136,12 @@ Del 10 al 23 de noviembre
 * 21/11: se crea la clase Suscriptor para separar los callbacks de MQTT de las vistas y APIs de Flask.
 * 22/11: se termina la implementación primaria de transferencias, pidiendo CBU y monto a transferir, y cambiando dichos valores en las cuentas.
 
-# PC Admin
+## PC Admin
 * 18/11: se añade CBU automático al momento de crear una tarjeta/cuenta.
 * 20/11: se implementa instancia Axios para simplificar URLs en el index.js del backend.
+
+## Tópicos MQTT
+* 20/11: "cbu_request" publicado por Raspberry, pasando el CBU ingresado en Flask.
+* 20/11: "cbu_response" publicado por PC, pasando el nombre de la cuenta asociada al CBU.
+* 22/11: "transfer_request" publicado por Raspberry, pasando tarjeta origen, CBU destino y monto a transferir.
+* 22/11: "transfer_response" publicado por PC, pasando el nuevo saldo en la cuenta origen.
