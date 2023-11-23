@@ -130,9 +130,9 @@ Del 10 al 23 de noviembre
 * 14/11: se crea una aplicación sencilla de Flask con las pantallas de "Esperando tarjeta" e "Ingreso PIN". Se agrega sonido al presionar las teclas del cajero (NumPad, Enter y Backspace)
 * 16/11: se agrega chequeo de PIN y pantalla de Menú con opción funcional de "Terminar".
 * 18/11: se agrega la MEF y sus estados, en base a lo desarrollado previamente para la versión por consola (CLI). Se añade la fecha y hora al Menú y la pantalla de consulta de saldo. También se agrega una pantalla intermedia "PIN Ack", mientras se recibe el PIN del backend, y una pantalla de error.
-* 20/11: se implementan las opciones de depósito y retiro de dinero, y se agregan los límites de cajero desarrollados para CLI.
+* 20/11: se implementan los depósitos y retiros de dinero, y se agregan los límites de cajero desarrollados para CLI.
 * 20/11: se publica estado al iniciar y detener el servidor. Se permite elegir opción del menú con el NumPad o los botones mostrados por HTML.
-* 20/11: se agrega opción "Realizar transferencia", que permite ingresar CBU y muestra el nombre de la persona asociado al mismo.
+* 20/11: se agrega opción "Realizar transferencia", que permite ingresar CBU y muestra el nombre de la persona asociada.
 * 21/11: se crea la clase Suscriptor para separar los callbacks de MQTT de las vistas y APIs de Flask.
 * 22/11: se termina la implementación primaria de transferencias, pidiendo CBU y monto a transferir, y cambiando dichos valores en las cuentas.
 
