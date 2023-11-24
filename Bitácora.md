@@ -124,7 +124,7 @@ Tkinter en Windows vs Linux (no funcional en Raspbian Lite):
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/5f54763c-eb2d-45ae-a3cb-83c3ecf23682)
 
 # Semanas 10 y 11
-Del 10 al 23 de noviembre
+Del 10 al 23 de noviembre. En dicha última fecha, se mostró el funcionamiento de la App Flask en clase de consulta, dando el visto bueno para comenzar la redacción del informe.
 
 ## RPI Flask
 * 14/11: se crea una aplicación sencilla de Flask con las pantallas de "Esperando tarjeta" e "Ingreso PIN". Se agrega sonido al presionar las teclas del cajero (NumPad, Enter y Backspace)
@@ -135,6 +135,7 @@ Del 10 al 23 de noviembre
 * 20/11: se agrega opción "Realizar transferencia", que permite ingresar CBU y muestra el nombre de la persona asociada.
 * 21/11: se crea la clase Suscriptor para separar los callbacks de MQTT de las vistas y APIs de Flask.
 * 22/11: se termina la implementación primaria de transferencias, pidiendo CBU y monto a transferir, y cambiando dichos valores en las cuentas.
+* 23/11: se corrige estado Error, reasignando los mensajes luego de realizar cambio de estado.
 
 ## PC Admin
 * 18/11: se añade CBU automático al momento de crear una tarjeta/cuenta.
@@ -145,3 +146,10 @@ Del 10 al 23 de noviembre
 * 20/11: "cbu_response" publicado por PC, pasando el nombre de la cuenta asociada al CBU.
 * 22/11: "transfer_request" publicado por Raspberry, pasando tarjeta origen, CBU destino y monto a transferir.
 * 22/11: "transfer_response" publicado por PC, pasando el nuevo saldo en la cuenta origen.
+
+# Semana 12
+Del 24 al 30 de noviembre. Se prevee tener una versión semi-finalizada del informe para la clase de consulta.
+
+* 24/11: se diferencian los errores de tarjeta bloqueada y tarjeta no registrada al momento de autenticación.
+* 24/11: se adelanta control de CBU origen y destino distintos a la consulta CBU Info Request
+* 24/11: se reduce el número de consultas a MongoDB por operación guardando el cardID en RPI
