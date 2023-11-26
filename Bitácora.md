@@ -121,8 +121,6 @@ Del 27 de octubre al 9 de noviembre, fecha de entrega del segundo avance.
 
 Tkinter en Windows vs Linux (no funcional en Raspbian Lite):
 
-![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/5f54763c-eb2d-45ae-a3cb-83c3ecf23682)
-
 # Semanas 10 y 11
 Del 10 al 23 de noviembre. En dicha última fecha, se mostró el funcionamiento de la App Flask en clase de consulta, dando el visto bueno para comenzar la redacción del informe.
 
@@ -150,6 +148,14 @@ Del 10 al 23 de noviembre. En dicha última fecha, se mostró el funcionamiento 
 # Semana 12
 Del 24 al 30 de noviembre. Se prevee tener una versión semi-finalizada del informe para la clase de consulta.
 
+## Optimizaciones finales
 * 24/11: se diferencian los errores de tarjeta bloqueada y tarjeta no registrada al momento de autenticación.
 * 24/11: se adelanta control de CBU origen y destino distintos a la consulta CBU Info Request
 * 24/11: se reduce el número de consultas a MongoDB por operación guardando el cardID en RPI
+* 25/11: se combinan los tópicos "cajero/limite_min" y "cajero/limite_max" en "cajero/limites"
+* 26/11: se persiste el efectivo en cajero en txt, similar a los limites del cajero
+
+## Frontend
+* 26/11: se agrega página para ver el listado de cuentas (CBU, alta, cliente y saldo)
+
+![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/48c7d1f7-2295-4757-9cf7-e56c5a7025ee)
