@@ -148,14 +148,24 @@ Del 10 al 23 de noviembre. En dicha última fecha, se mostró el funcionamiento 
 # Semana 12
 Del 24 al 30 de noviembre. Se prevee tener una versión semi-finalizada del informe para la clase de consulta.
 
-## Optimizaciones finales
+## Optimizaciones
 * 24/11: se diferencian los errores de tarjeta bloqueada y tarjeta no registrada al momento de autenticación.
 * 24/11: se adelanta control de CBU origen y destino distintos a la consulta CBU Info Request
 * 24/11: se reduce el número de consultas a MongoDB por operación guardando el cardID en RPI
 * 25/11: se combinan los tópicos "cajero/limite_min" y "cajero/limite_max" en "cajero/limites"
 * 26/11: se persiste el efectivo en cajero en txt, similar a los limites del cajero
+* 29/11: denominación getAll para obtener todos los documentos en controladores.
 
 ## Frontend
 * 26/11: se agrega página para ver el listado de cuentas (CBU, alta, cliente y saldo)
+* 29/11: se agrega sonido de error leve para estado Error en Flask.
 
 ![image](https://github.com/tpII/2023-G3-ATM-RPIWeb/assets/66924320/48c7d1f7-2295-4757-9cf7-e56c5a7025ee)
+
+# Semana final
+Hasta la entrega del informe completo.
+
+* 4/12: restricción de número de tarjeta irrepetible al registrar.
+* 4/12: "res" en then de peticiones POST para esperar por respuesta.
+* 4/12: editor de efectivo funcional para HomePage usando Modal.
+* 4/12: tópico "cajero/efectivo" es publicado también por backend.
